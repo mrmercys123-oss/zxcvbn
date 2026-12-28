@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "darger",
+  "version": "${version}",
+  "name": "Darger",
+  "description": "Мод Darger: домик с предметом ???, 10 способностей и система квестов.",
+  "authors": ["Darger Team"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.darger.DargerMod"],
+    "client": ["com.example.darger.DargerClient"]
+  },
+  "mixins": [
+    "darger.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
